@@ -1183,7 +1183,7 @@
             synced: false,
             error:
               data.error ||
-              "Сервер не сохранил заявку. Проверьте Netlify Blobs (NETLIFY_SITE_ID + NETLIFY_AUTH_TOKEN) и откройте сайт по ссылке Netlify, не как файл.",
+              "Сервер не сохранил заявку. Повторите попытку на опубликованном сайте Netlify.",
           };
         }
         const local = createOrderLocal(payload);
