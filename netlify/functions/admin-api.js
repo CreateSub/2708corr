@@ -1,5 +1,5 @@
 /**
- * Admin API (Netlify Blobs + env secrets).
+ * Admin API (Netlify Database + env secrets).
  * POST actions: login | changePassword | listInventory | addInventory | removeInventory | listAdminsMeta
  * GET: health / seed status (no secrets)
  *
@@ -217,7 +217,7 @@ exports.handler = async (event) => {
   try {
     store = getRentalStore(STORE, event);
   } catch (err) {
-    return json(500, { ok: false, error: "Blobs: " + (err.message || err) });
+    return json(500, { ok: false, error: "Database: " + (err.message || err) });
   }
 
   if (event.httpMethod === "GET") {

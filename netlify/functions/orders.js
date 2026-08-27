@@ -1,5 +1,5 @@
 /**
- * Shared orders + reviews API (Netlify Blobs).
+ * Shared orders + reviews API (Netlify Database).
  * Occupied dates are per-city: "tyumen|2026-08-23"
  *
  * GET  /api/orders?city=tyumen (optional city filter for calendar)
@@ -422,7 +422,7 @@ exports.handler = async (event) => {
   } catch (err) {
     return json(500, {
       ok: false,
-      error: "Netlify Blobs недоступны: " + (err.message || err),
+      error: "Netlify Database недоступна: " + (err.message || err),
     });
   }
 
